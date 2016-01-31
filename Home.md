@@ -11,7 +11,7 @@ Warning: as this is a very new project, it has not been tried on a wide variety 
 Dsmrd is currently only available as source download.
 
 Grab the latest source download here:
-* [v0.1.0](https://github.com/dsmrd/dsmrd/releases/download/v0.1.0/dsmrd-0.1.0.tar.gz)
+* https://github.com/dsmrd/dsmrd/releases/latest
 
 # Build from source
 
