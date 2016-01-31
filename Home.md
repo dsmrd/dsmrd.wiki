@@ -22,3 +22,11 @@ dsmrd build process is similar to other GNU style packages:
 * run 'make install' to install the package into the default location
 
 You can now start the daemon by running 'dsmrd'.
+
+# Info on P1-o-USB converter cable
+
+Off course I fabricated my own contraption. You can find more information here:
+* https://www.domoticz.com/forum/viewtopic.php?f=14&t=4970&p=72726#p72726
+* http://gejanssen.com/howto/Slimme-meter-uitlezen/
+* http://www.quassi.nl/2015/01/03/read-data-from-the-landis-gyr-e350-smart-meter/
+* http://gathering.tweakers.net/forum/list_messages/1578510
