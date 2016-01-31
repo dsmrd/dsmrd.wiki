@@ -23,7 +23,7 @@ dsmrd build process is similar to other GNU style packages:
 
 You can now start the daemon by running 'dsmrd'.
 
-# Info on P1-o-USB converter cable
+# Info on P1-to-USB converter cable
 
 Off course I fabricated my own contraption. You can find more information here:
 * https://www.domoticz.com/forum/viewtopic.php?f=14&t=4970&p=72726#p72726
