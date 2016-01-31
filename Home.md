@@ -2,7 +2,7 @@
 
 Dsmrd is a daemon to read out the P1 port of dutch smart meter systems. It is compliant to the DSMR Companion standard v5.1 and earlier versions of the protocol. Dsmrd also incorporates a small web server that can be used to watch the meter from remote PC and/or smartphone and tablet.
 
-Currently dsmr runs on Linux (including Raspberry PI w/ Raspbian) and FreeBSD.
+Currently dsmr runs on Linux, including Raspberry PI (https://www.raspberrypi.org/) w/ Raspbian, and FreeBSD.
 
 Warning: as this is a very new project, it has not been tried on a wide variety of smart meters yet! Should you encounter any problems during building, running or receive errors or warnings in the log, please mail me (mailto:info@dsmrd.org) and I will take a look at it. My goal is of course to support as many meters as possible!
 
