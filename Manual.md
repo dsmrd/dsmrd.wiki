@@ -6,3 +6,6 @@
 * -p &lt;port&gt;: Port to run webserver on (default: 8888)
 * -t: Not a terminal, do not configure
 * -v: Verbose mode, use in combination with -D
+
+Example:
+    $ dsmrd -l /dev/ttyUSB0 -s 115200 -p 8888
