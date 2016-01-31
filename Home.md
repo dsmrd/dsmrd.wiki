@@ -30,3 +30,5 @@ Off course I fabricated my own contraption. You can find more information here:
 * http://gejanssen.com/howto/Slimme-meter-uitlezen/
 * http://www.quassi.nl/2015/01/03/read-data-from-the-landis-gyr-e350-smart-meter/
 * http://gathering.tweakers.net/forum/list_messages/1578510
+* http://domoticx.com/p1-poort-slimme-meter-uitlezen-hardware/
+* http://www.maartendamen.com/2012/04/new-smart-meter-installed-iskra-me382-and-landis-gyr-gasmeter-e06140/
