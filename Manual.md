@@ -8,4 +8,5 @@
 * -v: Verbose mode, use in combination with -D
 
 Example:
-    $ dsmrd -l /dev/ttyUSB0 -s 115200 -p 8888
+
+        $ dsmrd -l /dev/ttyUSB0 -s 115200 -p 8888
