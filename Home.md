@@ -11,7 +11,7 @@ Warning: as this is a very new project, it has not been tried on a wide variety 
 * Runs as Linux daemon background process
 * Fast portable C code
 * Synchronous I/O event scheduler
-* Compliant DSMR decoder, up to version 5.1 of the protocol
+* Compliant DSMR decoder, up to version 5.1 of the DSMR P1 Companion Standard
 * Strict protocol decoder, much checking
 * CRC checking to avoid bit errors
 * Built-in HTTP 1.1 miniature webserver
