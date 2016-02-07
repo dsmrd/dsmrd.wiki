@@ -6,6 +6,20 @@ Currently dsmr runs on Linux, including Raspberry PI (https://www.raspberrypi.or
 
 Warning: as this is a very new project, it has not been tried on a wide variety of smart meters yet! Should you encounter any problems during building, running or receive errors or warnings in the log, please mail me (mailto:info@dsmrd.org) and I will take a look at it. My goal is of course to support as many meters as possible!
 
+# Features
+
+* Runs as Linux daemon background process
+* Fast portable C code
+* Synchronous I/O event scheduler
+* Compliant DSMR decoder, up to version 5.1 of the protocol
+* Strict protocol decoder, much checking
+* CRC checking to avoid bit errors
+* Built-in HTTP 1.1 miniature webserver
+* REST API for easy integration into home automation
+* Logging to standard syslog daemon factility
+* Logs extensive debugging information
+* Configurable serial port parameters
+
 # Download
 
 Dsmrd is currently only available as source download.
